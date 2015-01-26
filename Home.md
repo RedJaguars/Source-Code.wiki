@@ -13,3 +13,5 @@
 * Use spaces to seperate operators
 * Temporary variables must be named 'temp' along with what it should contain
 * A standard comment format must be used ex. // or /**/
+* Avoid the use of abbreviations instead use descriptive words
+* Using numbers for naming variables is highly discouraged
