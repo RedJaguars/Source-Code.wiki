@@ -10,6 +10,7 @@
 * At least include one comment in each method/fucntion to describe its purpose.
 * Always use brackets even for bodies with single statements.
 * Use spaces to seperate operators
+* Variables must be declared in camelCase
 * Temporary variables must be named 'temp' along with what it should contain
 * A standard comment format must be used ex. // or /**/
 * Avoid the use of abbreviations instead use descriptive words
